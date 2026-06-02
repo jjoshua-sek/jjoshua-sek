@@ -81,7 +81,7 @@ A full-stack web platform unifying electronic registration and student affairs f
 - Designed for **RA 10173 (Philippine Data Privacy Act)** compliance with consent gating, append-only audit logs, and data minimization
 - Webhook-driven async AI pipeline so submissions feel instant while summarization runs in the background
 
-🔗 [Repository](https://github.com/jjoshua-sek/tup-usms) · Live demo pending Vercel deployment
+🔗 [Repository](https://github.com/jjoshua-sek/tup-usms) 
 
 ---
 
